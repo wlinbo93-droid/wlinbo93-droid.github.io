@@ -17,7 +17,7 @@ const lines=[
   ['','<span class="v">mugou/</span>            家具二选一 · 已上线'],
   ['','<span class="v">video-subtitle/</span>   20 语种字幕审核'],
   ['','<span class="v">zhide-ai/</span>         对话式求职助手'],
-  ['c','… 以及 6 个实验室项目'],
+  ['c','… 以及 5 个实验室项目'],
   ['',''],
   ['p','$ eval --gate halo-studio'],
   ['','审核红线漏放 ........ <span class="ok">0</span>'],

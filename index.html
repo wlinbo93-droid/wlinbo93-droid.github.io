@@ -31,7 +31,7 @@
       <p class="lead">8 年出海社交直播行业经验，UI 设计出身，转做产品经理。会定义 AI 能做什么、不能做什么，也会用 Claude Code / Codex 把方案做成能运行的 Demo，再用评测集检验它。</p>
       <div class="hero-actions">
         <a class="btn primary" href="#work">看主打项目 <span>→</span></a>
-        <a class="btn ghost" href="#lab">在线 Demo</a>
+        <a class="btn ghost" href="#demos">在线 Demo</a>
       </div>
     </div>
 
@@ -44,8 +44,22 @@
   <section class="stats reveal">
     <div><b data-count="8">8</b><span>年出海社交直播<br>中东 / 北美</span></div>
     <div><b data-count="5">5</b><span>个 Agent 协作的<br>运营中台</span></div>
-    <div><b data-count="6">6</b><span>个公网可访问的<br>Demo 和工具</span></div>
+    <div><b>7</b><span>个可以在线打开的<br>Demo 和工具</span></div>
     <div><b>4<small>×</small>105</b><span>条素材评测<br>（广告审核助手）</span></div>
+  </section>
+
+  <section id="demos" class="demos reveal">
+    <p class="mono kicker">LIVE DEMOS · 点开就能用</p>
+    <div class="demo-list">
+      <a href="https://mugou-furniture-choice.netlify.app/" target="_blank" rel="noopener"><b>木狗 · 家具二选一</b><span>上传两件家具截图，AI 给出推荐</span><i>↗</i></a>
+      <a href="https://ad-review-advisor.yangfei-review.workers.dev/" target="_blank" rel="noopener"><b>广告审核助手</b><span>需填入自己的 DeepSeek Key</span><i>↗</i></a>
+      <a href="demos/zhide/" target="_blank" rel="noopener"><b>职得 AI</b><span>界面与岗位库可体验，AI 对话需本地服务</span><i>↗</i></a>
+      <a href="demos/glasses-ppt/" target="_blank" rel="noopener"><b>AI 眼镜发布会 PPT</b><span>16 页网页演示，按 → 翻页、P 自动播放</span><i>↗</i></a>
+      <a href="https://thriving-chimera-52db78.netlify.app/" target="_blank" rel="noopener"><b>3D 汽车体验馆</b><span>建议用电脑打开</span><i>↗</i></a>
+      <a href="https://heyu-operations.onrender.com/" target="_blank" rel="noopener"><b>种草助手</b><span>界面可看，生成需口令；首次打开约 15 秒</span><i>↗</i></a>
+      <a href="https://unique-gecko-79ecca.netlify.app/" target="_blank" rel="noopener"><b>摸鱼喵桌宠</b><span>官网与 Mac 安装包</span><i>↗</i></a>
+    </div>
+    <p class="note mono">Halo Studio、多语言字幕工具依赖本地模型和服务，暂不能公开在线运行，下方放了录屏和截图，面试时可以现场演示。</p>
   </section>
 
   <!-- WORK -->
@@ -67,7 +81,7 @@
         </ul>
         <dl class="kv mono">
           <dt>形态</dt><dd>5 个 Agent：活动 · 礼物 · 审核 · 客服 · 看板</dd>
-          <dt>Demo</dt><dd>复盘重做版，FastAPI + 原生前端，真实调用模型，业务数据为模拟</dd>
+          <dt>Demo</dt><dd>复盘重做版，FastAPI + 原生前端，真实调用模型，业务数据为模拟。需要后端和模型密钥，暂不公开在线，下方是录屏</dd>
         </dl>
       </div>
       <div class="case-body">
@@ -174,7 +188,7 @@
         </ul>
         <dl class="kv mono">
           <dt>技术</dt><dd>本地 Whisper large-v3 转写 + DeepSeek 直接译成中文，生成两份时间轴一致的字幕</dd>
-          <dt>使用</dt><dd>本地工具，设计师上传视频，把结果拖进剪映</dd>
+          <dt>使用</dt><dd>本地工具（模型约 3GB，跑在设计师电脑上），暂不能在线体验</dd>
         </dl>
       </div>
       <div class="case-body">
@@ -203,7 +217,7 @@
         </ul>
         <dl class="kv mono">
           <dt>技术</dt><dd>React 前端 + Python 后端 + 本地 981 个岗位库 + Dify 对话流</dd>
-          <dt>状态</dt><dd>本地可运行 Demo，已打包 Mac 交付版；真实 AI 调用和手机端尚未验收</dd>
+          <dt>体验</dt><dd><a href="demos/zhide/" target="_blank" rel="noopener">在线体验 ↗</a>（界面和岗位库；AI 对话需连本地 Dify）</dd>
         </dl>
       </div>
       <div class="case-body">
@@ -241,23 +255,23 @@
         </div>
       </a>
 
-      <div class="tile t-zc reveal">
+      <a class="tile t-zc reveal" href="https://heyu-operations.onrender.com/" target="_blank" rel="noopener">
         <img src="assets/img/zhongcao.jpg" alt="种草助手运营网页" loading="lazy">
         <div class="tile-txt">
-          <p class="mono tag">DIFY 61 节点 · 课程项目</p>
+          <p class="mono tag">DIFY 61 节点 · 课程项目 · 在线 ↗</p>
           <h3>种草助手</h3>
           <p>输入商品后生成小红书、抖音、淘宝三个渠道的种草文案，带自审和转人工。10 条测试里 7 条首轮通过，2 条重写后通过，1 条按预期转人工。</p>
         </div>
-      </div>
+      </a>
 
-      <div class="tile t-glass reveal">
+      <a class="tile t-glass reveal" href="demos/glasses-ppt/" target="_blank" rel="noopener">
         <div class="duo"><img src="assets/img/glasses-ppt.jpg" alt="智能眼镜发布会网页 PPT 封面" loading="lazy"><img src="assets/img/glasses-drive.jpg" alt="网页 PPT：开车场景提醒" loading="lazy"></div>
         <div class="tile-txt">
-          <p class="mono tag">多模态 · 网页 PPT · 个人项目</p>
+          <p class="mono tag">多模态 · 网页 PPT · 个人项目 · 在线 ↗</p>
           <h3>AI 眼镜「米露」与发布会网页 PPT</h3>
           <p>智能眼镜里的情感陪伴宠物。我把发布会做成了 16 页网页 PPT，用「有你在的一天」六幕场景演示：起床、找车、开车提醒、回忆照片……宠物用绿幕视频实时抠像，字幕逐字出现，可以自动播放。语音部分接入 Qwen Omni，手机上已经能实时对话。</p>
         </div>
-      </div>
+      </a>
 
       <div class="tile t-moon reveal">
         <img src="assets/img/moonling.jpg" alt="Moonling Agent 全景" loading="lazy">
@@ -268,17 +282,12 @@
         </div>
       </div>
 
-      <a class="tile t-text reveal" href="https://unique-gecko-79ecca.netlify.app/" target="_blank" rel="noopener">
+      <a class="tile t-text t-wide reveal" href="https://unique-gecko-79ecca.netlify.app/" target="_blank" rel="noopener">
         <p class="mono tag">MACOS APP · 课程项目 ↗</p>
         <h3>摸鱼喵桌宠</h3>
         <p>Swift 写的 Mac 桌面宠物，可以摸、可以聊天（DeepSeek），有官网和安装包。</p>
       </a>
 
-      <a class="tile t-text reveal" href="https://xiaozhou-title.netlify.app/" target="_blank" rel="noopener">
-        <p class="mono tag">DIFY · 课程项目 ↗</p>
-        <h3>营销标题流水线</h3>
-        <p>输入商品名，生成营销标题并判断风险，有风险就转人工复核。</p>
-      </a>
     </div>
   </section>
 

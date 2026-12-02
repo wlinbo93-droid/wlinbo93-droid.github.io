@@ -80,6 +80,17 @@ h1{margin:26px 0 22px;font-size:clamp(40px,6.2vw,76px);line-height:1.08;font-wei
 .stats b small{font-size:.55em;color:var(--dim);margin:0 2px}
 .stats span{display:block;margin-top:10px;font-size:13px;color:var(--dim);line-height:1.5}
 
+/* demos */
+.demos{max-width:1240px;margin:56px auto 0;padding:0 clamp(20px,5vw,64px)}
+.demo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:4px}
+.demo-list a{position:relative;display:block;padding:16px 40px 16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);transition:border-color .25s,transform .25s,background .25s}
+.demo-list a:hover{border-color:rgba(62,230,196,.45);background:rgba(62,230,196,.04);transform:translateY(-2px)}
+.demo-list b{display:block;font-size:15px;font-weight:600}
+.demo-list span{display:block;font-size:12.5px;color:var(--dim);margin-top:4px;line-height:1.5}
+.demo-list i{position:absolute;right:16px;top:16px;font-style:normal;color:var(--a2);transition:transform .25s}
+.demo-list a:hover i{transform:translate(2px,-2px)}
+.demo-list a::before{content:"";position:absolute;left:18px;top:-1px;width:24px;height:2px;background:var(--a2);border-radius:2px;opacity:.7}
+
 /* sections */
 .section{max-width:1240px;margin:0 auto;padding:clamp(80px,13vh,140px) clamp(20px,5vw,64px) 0}
 .sec-head{margin-bottom:48px;max-width:720px}
@@ -160,6 +171,7 @@ a.tile:hover{transform:translateY(-3px)}
 .duo img+img{border-left:1px solid var(--line)}
 .t-moon img{aspect-ratio:auto;flex:1;min-height:180px}
 .t-text{grid-column:span 3;justify-content:flex-end;min-height:180px}
+.t-wide{grid-column:span 6;min-height:150px}
 
 /* method */
 .method{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
@@ -200,7 +212,7 @@ a.tile:hover{transform:translateY(-3px)}
   .method li:nth-child(3){padding-left:0;border-left:0}
   .bento{grid-template-columns:repeat(2,1fr)}
   .t-car,.t-zc,.t-glass,.t-moon{grid-column:span 2;grid-row:auto}
-  .t-text{grid-column:span 1}
+  .t-text,.t-wide{grid-column:span 2}
   .duo{grid-template-columns:1fr}
   .duo img+img{border-left:0;border-top:1px solid var(--line)}
 }

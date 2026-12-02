@@ -1,0 +1,38 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1218" height="206" viewBox="0 0 1218 206" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 3">
+<g id="Ellipse 6" filter="url(#filter0_f_0_5)">
+<ellipse cx="487.5" cy="103" rx="447.5" ry="63" fill="url(#paint0_linear_0_5)"/>
+</g>
+<g id="Ellipse 7" filter="url(#filter1_f_0_5)">
+<ellipse cx="730.5" cy="103" rx="447.5" ry="63" fill="url(#paint1_linear_0_5)"/>
+</g>
+<g id="Ellipse 5" filter="url(#filter2_f_0_5)">
+<ellipse cx="598.5" cy="68.5" rx="447.5" ry="12.5" fill="white" style="fill:white;fill-opacity:1;"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_5" x="0" y="0" width="975" height="206" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="20" result="effect1_foregroundBlur_0_5"/>
+</filter>
+<filter id="filter1_f_0_5" x="243" y="0" width="975" height="206" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="20" result="effect1_foregroundBlur_0_5"/>
+</filter>
+<filter id="filter2_f_0_5" x="131" y="36" width="935" height="65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_0_5"/>
+</filter>
+<linearGradient id="paint0_linear_0_5" x1="40" y1="103" x2="686.5" y2="40" gradientUnits="userSpaceOnUse">
+<stop stop-color="#21DEFF" style="stop-color:#21DEFF;stop-color:color(display-p3 0.1300 0.8695 1.0000);stop-opacity:1;"/>
+<stop offset="1" stop-color="#1530FE" style="stop-color:#1530FE;stop-color:color(display-p3 0.0817 0.1886 0.9979);stop-opacity:1;"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_5" x1="295.5" y1="40" x2="1178" y2="103" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF7FE7" style="stop-color:#FF7FE7;stop-color:color(display-p3 1.0000 0.4966 0.9077);stop-opacity:1;"/>
+<stop offset="1" stop-color="#F53548" style="stop-color:#F53548;stop-color:color(display-p3 0.9608 0.2086 0.2838);stop-opacity:1;"/>
+</linearGradient>
+</defs>
+</svg>
