@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>王邻博 · AI 产品经理作品集</title>
+<meta name="description" content="王邻博的 AI 产品作品集：多 Agent 中台、AI 审核与评测、Vibe Coding 原型。">
+<meta name="theme-color" content="#06070a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot"></span>王邻博<span class="brand-sub">/ AI PM</span></a>
+  <nav>
+    <a href="#work">主打项目</a>
+    <a href="#lab">实验室</a>
+    <a href="#method">方法</a>
+    <a href="#contact" class="nav-cta">联系我</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow mono"><span class="pulse"></span>OPEN TO WORK · AI 产品经理 · 成都</p>
+      <h1>把业务问题<br>做成<span class="grad">能跑、<span class="nw">能评测</span></span><br>的 AI 产品<span class="caret">_</span></h1>
+      <p class="lead">8 年出海社交直播行业经验，UI 设计出身，转做产品经理。会定义 AI 能做什么、不能做什么，也会用 Claude Code / Codex 把方案做成能运行的 Demo，再用评测集检验它。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#work">看主打项目 <span>→</span></a>
+        <a class="btn ghost" href="#lab">在线 Demo</a>
+      </div>
+    </div>
+
+    <div class="terminal" aria-label="项目概览">
+      <div class="term-bar"><i></i><i></i><i></i><span class="mono">~/AI项目 — zsh</span></div>
+      <pre class="mono term-body" id="term"></pre>
+    </div>
+  </section>
+
+  <section class="stats reveal">
+    <div><b data-count="8">8</b><span>年出海社交直播<br>中东 / 北美</span></div>
+    <div><b data-count="5">5</b><span>个 Agent 协作的<br>运营中台</span></div>
+    <div><b data-count="6">6</b><span>个公网可访问的<br>Demo 和工具</span></div>
+    <div><b>4<small>×</small>105</b><span>条素材评测<br>（广告审核助手）</span></div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="sec-head reveal">
+      <p class="mono kicker">01 / SELECTED WORK</p>
+      <h2>主打项目</h2>
+      <p class="sec-desc">每个项目按「问题 → 判断 → 方案 → 评测 → 结果」来讲。标签会写明是公司项目、个人项目还是课程项目，Demo 是不是复盘重做的。</p>
+    </div>
+
+    <!-- HALO -->
+    <article class="case reveal" id="halo">
+      <div class="case-meta">
+        <p class="mono idx">01</p>
+        <h3>Halo Studio</h3>
+        <p class="case-sub">出海直播平台的 AI 运营中台</p>
+        <ul class="chips">
+          <li class="chip warm">公司项目</li><li class="chip">产品经理</li><li class="chip">Multi-Agent</li><li class="chip">Eval 门禁</li><li class="chip">Human-in-the-Loop</li>
+        </ul>
+        <dl class="kv mono">
+          <dt>形态</dt><dd>5 个 Agent：活动 · 礼物 · 审核 · 客服 · 看板</dd>
+          <dt>Demo</dt><dd>复盘重做版，FastAPI + 原生前端，真实调用模型，业务数据为模拟</dd>
+        </dl>
+      </div>
+      <div class="case-body">
+        <div class="media">
+          <video src="assets/video/halo-hub.mp4" poster="assets/img/halo-hub-poster.jpg" preload="none" controls playsinline muted></video>
+          <p class="cap mono">▶ Demo 录屏：中台里由活动 bot 出稿，运营审核后点击上线</p>
+        </div>
+        <div class="story">
+          <div><h4>问题</h4><p>平台的新礼物和活动素材都靠 2–3 名设计师手工制作，一期活动大约 2 周才能上线。审核和客服也是人工处理，客服咨询里约六成是重复问题。</p></div>
+          <div><h4>判断</h4><p>访谈了运营、设计、审核、客服的同事，又分析了 8 家竞品。结论是瓶颈在运营产能，所以做一个共用底座的中台，而不是再加几个单点工具。</p></div>
+          <div><h4>方案</h4><p><b>AI 给判断，规则做决定，人工兜底。</b>涉及钱、合规和上架的决定不交给模型。客服先用关键词判断哪些必须转人工，再按意图分流。知识库只有约 120 条，先不上向量检索。定制礼物先开放给少数高消费用户。</p></div>
+          <div><h4>评测</h4><p>换模型或改 Prompt，都要把评测集全量重跑，分数下降就不上线。审核按地区、按类目逐步放权，错例每天进题库。</p></div>
+        </div>
+        <div class="metrics">
+          <div class="m"><b>2 周 → 5 分钟</b><span>活动素材出稿（上线后）</span></div>
+          <div class="m"><b>~90%</b><span>内容由 AI 直接审核</span></div>
+          <div class="m"><b>82%</b><span>客服咨询在应答范围内由 AI 解决</span></div>
+        </div>
+        <details class="fold">
+          <summary class="mono">复盘 Demo 的评测数据（构造题小样本）</summary>
+          <div class="fold-body">
+            <ul class="evals mono">
+              <li><span>审核红线漏放</span><b>0</b></li>
+              <li><span>客服「必须转人工」311 题漏转</span><b>0</b></li>
+              <li><span>活动数字错误拦截</span><b>15 / 15</b></li>
+              <li><span>客服意图两层都判对</span><b>66 / 69</b></li>
+            </ul>
+            <p class="note">以上是复盘重做 Demo 用构造题测出的结果，不代表线上准确率。</p>
+            <div class="thumbs">
+              <figure><img src="assets/img/halo-loop.jpg" alt="Halo Studio 闭环总图" loading="lazy"><figcaption>闭环：生产 → 上架 → 复盘 → 回流</figcaption></figure>
+              <figure><img src="assets/img/halo-review.jpg" alt="审核分流图" loading="lazy"><figcaption>审核分流：AI 先判，拿不准转人工</figcaption></figure>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <!-- AD REVIEW -->
+    <article class="case reveal" id="ad">
+      <div class="case-meta">
+        <p class="mono idx">02</p>
+        <h3>广告审核助手</h3>
+        <p class="case-sub">投放前按广告法和平台规则做初审</p>
+        <ul class="chips">
+          <li class="chip">课程项目</li><li class="chip">RAG</li><li class="chip">Dify 35 节点</li><li class="chip">多模态</li><li class="chip live">已上线</li>
+        </ul>
+        <dl class="kv mono">
+          <dt>技术</dt><dd>Dify 工作流 + 法规知识库 198 个切片 + DeepSeek；网页版部署在 Cloudflare</dd>
+          <dt>体验</dt><dd><a href="https://ad-review-advisor.yangfei-review.workers.dev/" target="_blank" rel="noopener">在线体验 ↗</a>（需要自己填 DeepSeek Key）</dd>
+        </dl>
+      </div>
+      <div class="case-body">
+        <div class="media"><img src="assets/img/ad-1.jpg" alt="广告审核助手：选择顾问页" loading="lazy"></div>
+        <div class="story">
+          <div><h4>问题</h4><p>电商运营投放前要逐条检查文案、图片和视频是否违反广告法和平台规则，人工审核慢，尺度也不统一。</p></div>
+          <div><h4>方案</h4><p>先把法规切片后放进知识库，模型初审后给出违规点和依据，拿不准的标为「需要人工」，不替运营做最终决定。</p></div>
+          <div><h4>评测</h4><p>同一批 105 条素材（小红书、抖音、淘宝）做了 4 轮评测和复评。因为没有人工标注的标准答案，<b>不报准确率</b>，而是把结果拆成「一致通过 / 疑似误拦 / 超出范围」逐类找原因，再改规则。</p></div>
+        </div>
+        <div class="metrics">
+          <div class="m"><b>4 轮 × 105</b><span>条素材评测与复评，覆盖 3 个渠道</span></div>
+          <div class="m"><b>27 条</b><span>第二轮标出的疑似误拦，逐条找原因</span></div>
+          <div class="m"><b>198</b><span>法规知识库切片</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- MUGOU -->
+    <article class="case reveal" id="mugou">
+      <div class="case-meta">
+        <p class="mono idx">03</p>
+        <h3>木狗 · 家具二选一</h3>
+        <p class="case-sub">帮装修的年轻人在两件实木家具里做选择</p>
+        <ul class="chips">
+          <li class="chip warm">个人项目</li><li class="chip">从 0 到 1</li><li class="chip">视觉识别</li><li class="chip">知识库</li><li class="chip live">已上线</li>
+        </ul>
+        <dl class="kv mono">
+          <dt>技术</dt><dd>网页 + DeepSeek 图片识别 + 5 位博主文章整理的 10 条选购规则；部署在 Netlify</dd>
+          <dt>体验</dt><dd><a href="https://mugou-furniture-choice.netlify.app/" target="_blank" rel="noopener">在线体验 ↗</a>（公开，全站共 100 次额度）</dd>
+        </dl>
+      </div>
+      <div class="case-body">
+        <div class="media"><img src="assets/img/mugou-home.jpg" alt="木狗首页" loading="lazy"></div>
+        <div class="story">
+          <div><h4>问题</h4><p>想省钱的年轻人在淘宝上看中两件实木家具，但看不懂材质和工艺，商品详情图又长又乱。</p></div>
+          <div><h4>关键取舍</h4><p>一开始想直接解析商品链接，实测淘宝和拼多多只返回登录页，<b>就改成上传截图</b>。用户手填的实际成交价优先于截图上的价格。信息不全时扣「证据分」，但不把未知当成差评；依据不够时不硬选赢家。</p></div>
+          <div><h4>方案</h4><p>长图自动切片后识别，按六个维度打分（材质 30、结构工艺 22、尺寸 15、涂装环保 13、价格售后 10、外观口碑 8）。知识库评估和模型综合评估各占 50%，分数由代码汇总，模型不能改权重。</p></div>
+        </div>
+        <div class="metrics">
+          <div class="m"><b>13 次</b><span>线上完整一次分析的模型调用</span></div>
+          <div class="m"><b>104 秒</b><span>从四张截图到给出推荐</span></div>
+          <div class="m"><b>35 项</b><span>本机 24 项 + 云端 11 项自动测试通过</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- SUBTITLE -->
+    <article class="case reveal" id="subtitle">
+      <div class="case-meta">
+        <p class="mono idx">04</p>
+        <h3>出海视频多语言审核</h3>
+        <p class="case-sub">让设计师看懂外语素材，找到该剪的地方</p>
+        <ul class="chips">
+          <li class="chip warm">真实业务需求</li><li class="chip">独立开发</li><li class="chip">语音识别</li><li class="chip">20 种语言</li>
+        </ul>
+        <dl class="kv mono">
+          <dt>技术</dt><dd>本地 Whisper large-v3 转写 + DeepSeek 直接译成中文，生成两份时间轴一致的字幕</dd>
+          <dt>使用</dt><dd>本地工具，设计师上传视频，把结果拖进剪映</dd>
+        </dl>
+      </div>
+      <div class="case-body">
+        <div class="media"><img src="assets/img/subtitle-workbench.jpg" alt="出海视频工作台：多语言字幕" loading="lazy"></div>
+        <div class="story">
+          <div><h4>问题</h4><p>投放素材的设计师听不懂西语、阿语等视频里的对话，原来只能截图后交给翻译软件，脏话等违规内容容易漏掉。</p></div>
+          <div><h4>方案</h4><p>原语言字幕和中文字幕用同一套编号和时间轴，导入剪映后上下对照，删一段两条字幕一起删。默认自动识别语言，用户选错语言时会提示。<b>只做翻译辅助，是否合规由人判断。</b></p></div>
+          <div><h4>验证</h4><p>用 101 秒的西语采访实测：30 对字幕编号和时间完全一致，固定词组不会被切断。识别有分歧的句子会标出来让人复核。没有母语者逐句听审，所以不报准确率。</p></div>
+        </div>
+        <div class="metrics">
+          <div class="m"><b>20</b><span>种语言，共用一个本地模型</span></div>
+          <div class="m"><b>约 5 分钱</b><span>每条 101 秒视频的翻译费用（估算）</span></div>
+          <div class="m"><b>0</b><span>音视频上传云端，只上传识别出的文字</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ZHIDE -->
+    <article class="case reveal" id="zhide">
+      <div class="case-meta">
+        <p class="mono idx">05</p>
+        <h3>职得 AI</h3>
+        <p class="case-sub">把找岗位、读 JD、对照自己放进一段连续对话</p>
+        <ul class="chips">
+          <li class="chip warm">独立完成</li><li class="chip">对话式产品</li><li class="chip">交互设计</li><li class="chip">Dify</li>
+        </ul>
+        <dl class="kv mono">
+          <dt>技术</dt><dd>React 前端 + Python 后端 + 本地 981 个岗位库 + Dify 对话流</dd>
+          <dt>状态</dt><dd>本地可运行 Demo，已打包 Mac 交付版；真实 AI 调用和手机端尚未验收</dd>
+        </dl>
+      </div>
+      <div class="case-body">
+        <div class="media"><img src="assets/img/zhide-work.jpg" alt="职得 AI 求职工作台" loading="lazy"></div>
+        <div class="story">
+          <div><h4>问题</h4><p>想转型的求职者收藏了很多岗位，却越看越不知道自己适合哪个。看 JD、查词、对照简历、比较岗位，都在不同页面里各做各的。</p></div>
+          <div><h4>判断</h4><p>不是信息太少，而是缺少连续的分析。用户刚问完「这个岗位要什么」，紧接着就想问「我能不能胜任」「该投哪个」。所以把从求职意向出发和从 JD 出发的两类问题，放进<b>同一段对话</b>。</p></div>
+          <div><h4>方案</h4><p>中间是对话，右侧是岗位库：点一个岗位，它会以引用卡片的形式进入输入框，不用离开对话就能针对这份 JD 追问。左侧每个岗位留一份历史对话，可以回头再看。</p></div>
+          <div><h4>体验细节</h4><p>从 Figma 原稿还原界面。机器人 IP 会随状态变化：用户打字、等待回复、读到回复时各有不同动画，10 秒没操作会打瞌睡。另外做了 2 秒的玻璃质感开场动画。</p></div>
+        </div>
+        <div class="metrics">
+          <div class="m"><b>981</b><span>条真实岗位组成的本地岗位库</span></div>
+          <div class="m"><b>6 种</b><span>机器人状态随对话变化</span></div>
+          <div class="m"><b>33 项</b><span>前端 12 项 + 后端 21 项自动测试通过</span></div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- LAB -->
+  <section id="lab" class="section">
+    <div class="sec-head reveal">
+      <p class="mono kicker">02 / LAB</p>
+      <h2>实验室</h2>
+      <p class="sec-desc">一些更小的 Vibe Coding 作品，用来练手、验证想法，或者补上某一项能力。</p>
+    </div>
+
+    <div class="bento">
+      <a class="tile t-car reveal" href="https://thriving-chimera-52db78.netlify.app/" target="_blank" rel="noopener">
+        <img src="assets/img/car-hero.jpg" alt="3D 汽车体验馆" loading="lazy">
+        <div class="tile-txt">
+          <p class="mono tag">3D WEB · 课程项目 · 已上线 ↗</p>
+          <h3>汽车体验馆</h3>
+          <p>Three.js 做的 3D 展示页：8 秒入场灯光、换漆时车开出画面再开回来，还有 8 个年代的品牌历史板块。</p>
+        </div>
+      </a>
+
+      <div class="tile t-zc reveal">
+        <img src="assets/img/zhongcao.jpg" alt="种草助手运营网页" loading="lazy">
+        <div class="tile-txt">
+          <p class="mono tag">DIFY 61 节点 · 课程项目</p>
+          <h3>种草助手</h3>
+          <p>输入商品后生成小红书、抖音、淘宝三个渠道的种草文案，带自审和转人工。10 条测试里 7 条首轮通过，2 条重写后通过，1 条按预期转人工。</p>
+        </div>
+      </div>
+
+      <div class="tile t-glass reveal">
+        <div class="duo"><img src="assets/img/glasses-ppt.jpg" alt="智能眼镜发布会网页 PPT 封面" loading="lazy"><img src="assets/img/glasses-drive.jpg" alt="网页 PPT：开车场景提醒" loading="lazy"></div>
+        <div class="tile-txt">
+          <p class="mono tag">多模态 · 网页 PPT · 个人项目</p>
+          <h3>AI 眼镜「米露」与发布会网页 PPT</h3>
+          <p>智能眼镜里的情感陪伴宠物。我把发布会做成了 16 页网页 PPT，用「有你在的一天」六幕场景演示：起床、找车、开车提醒、回忆照片……宠物用绿幕视频实时抠像，字幕逐字出现，可以自动播放。语音部分接入 Qwen Omni，手机上已经能实时对话。</p>
+        </div>
+      </div>
+
+      <div class="tile t-moon reveal">
+        <img src="assets/img/moonling.jpg" alt="Moonling Agent 全景" loading="lazy">
+        <div class="tile-txt">
+          <p class="mono tag">PRD · 公司项目 · 立项</p>
+          <h3>Moonling</h3>
+          <p>面向美国家庭的宝宝睡眠记录与分析。方向几经推翻，从「哄睡安抚」收敛到「睡眠记录与健康分析」。安全提醒由规则保证，不交给模型。</p>
+        </div>
+      </div>
+
+      <a class="tile t-text reveal" href="https://unique-gecko-79ecca.netlify.app/" target="_blank" rel="noopener">
+        <p class="mono tag">MACOS APP · 课程项目 ↗</p>
+        <h3>摸鱼喵桌宠</h3>
+        <p>Swift 写的 Mac 桌面宠物，可以摸、可以聊天（DeepSeek），有官网和安装包。</p>
+      </a>
+
+      <a class="tile t-text reveal" href="https://xiaozhou-title.netlify.app/" target="_blank" rel="noopener">
+        <p class="mono tag">DIFY · 课程项目 ↗</p>
+        <h3>营销标题流水线</h3>
+        <p>输入商品名，生成营销标题并判断风险，有风险就转人工复核。</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" class="section">
+    <div class="sec-head reveal">
+      <p class="mono kicker">03 / HOW I WORK</p>
+      <h2>我怎么做 AI 产品</h2>
+    </div>
+    <ol class="method">
+      <li class="reveal"><span class="mono">01</span><h3>先找真实问题</h3><p>从业务瓶颈出发，不从技术出发。Halo 先访谈 4 类同事再定方向；木狗实测链接解析走不通就换方案。</p></li>
+      <li class="reveal"><span class="mono">02</span><h3>划清人机边界</h3><p>AI 给判断，规则做决定，人工兜底。钱、合规、上架这类决定一律不交给模型。</p></li>
+      <li class="reveal"><span class="mono">03</span><h3>评测门禁</h3><p>先有评测集，再改 Prompt 或换模型。分数下降不上线；没有标准答案时就不报准确率。</p></li>
+      <li class="reveal"><span class="mono">04</span><h3>回流迭代</h3><p>错例每天进题库，每周全量自测，按小切片迭代，每一版都要能真的用起来。</p></li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact reveal">
+    <p class="mono kicker">04 / CONTACT</p>
+    <h2>正在找 AI 产品经理的机会</h2>
+    <p class="sec-desc">方向：AI Agent 应用、出海社交 / 泛娱乐、AIGC。面试时可以现场演示上面的 Demo。</p>
+    <div class="contact-row">
+      <a class="btn primary" href="#work">再看一遍项目 <span>↑</span></a>
+      <span class="btn ghost">联系方式见简历</span>
+    </div>
+  </section>
+</main>
+
+<footer class="foot mono">
+  <span>© 2026 王邻博</span>
+  <span>本站由 AI 辅助设计与开发 · 内容与数据均为本人确认</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
