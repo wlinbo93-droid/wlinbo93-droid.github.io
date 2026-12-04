@@ -185,6 +185,9 @@ a.tile:hover{transform:translateY(-3px)}
 .contact{text-align:center;padding-bottom:40px}
 .contact .sec-desc{margin-left:auto;margin-right:auto;max-width:560px}
 .contact h2{font-size:clamp(32px,5vw,60px);background:linear-gradient(180deg,#fff,#8b90a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact-wechat{width:fit-content;margin:28px auto 0;padding:10px 10px 8px;border:1px solid transparent;border-radius:18px;background:linear-gradient(var(--bg2),var(--bg2)) padding-box,linear-gradient(135deg,var(--a1),var(--a2)) border-box}
+.contact-wechat img{width:188px;height:auto;border-radius:9px}
+.contact-wechat figcaption{margin-top:8px;color:var(--text);font-size:14px}
 .contact-row{display:flex;gap:12px;justify-content:center;margin-top:32px;flex-wrap:wrap}
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1240px;margin:100px auto 0;
   padding:24px clamp(20px,5vw,64px) 40px;border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
